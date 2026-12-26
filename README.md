@@ -1,5 +1,7 @@
 # Python-Agent-LangGraph
 
+> **สำหรับผู้เรียน:** ผู้เรียนใช้ repo [student-2026-AI-Harness-Engineering](https://github.com/aekanun2020/student-2026-AI-Harness-Engineering) ซึ่งมี Lab 1 ถึง Lab 6b และไม่ต้องมี MCP MSSQL Server ส่วน repo นี้เป็นชุด lab ต้นทางครบ 9 Lab ที่ต่อกับ MCP MSSQL Server
+
 > หลักสูตร **Agentic AI Development with Python (หลักสูตรที่ 2)** —
 > เขียน Agent ด้วย Pure Python ทีละขั้น (Lab 1–7) แล้วเปรียบเทียบกับ LangGraph (Lab 8) ก่อน deploy เป็น API Service (Lab 9)
 
